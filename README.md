@@ -1,4 +1,7 @@
 # fan_tachometer
+
+![GitHub License](https://img.shields.io/github/license/kreier/fan_tachometer)
+
 Determination of RPM of a fan or any rotation object with a photo resistor (up to 100 Hz or 6000 rpm). It is inspired by https://github.com/emwdx/fan_tachometer
 
 ## Hardware
